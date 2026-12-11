@@ -1,0 +1,6 @@
+ARREGLAR MYSQL - El Ultimo Elfo
+1) Copia ESTA carpeta dentro de ...\ElUltimoElfo_V12\AppWindows (o dejala donde quieras: te pedira la ruta).
+2) Doble clic en ARREGLAR_MYSQL.cmd. Arranca XAMPP MySQL, sube max_allowed_packet, crea la BD y prueba.
+3) Reemplaza V9Features.cs del proyecto por el de esta carpeta y recompila (INICIAR_EL_ULTIMO_ELFO.cmd).
+Cambios en V9Features.cs: busca mysql.exe en TODAS las unidades (antes solo C:\xampp, D:\xampp),
+usa config\mysql.path, lectura asincrona (antes se colgaba al recuperar partidas), timeout 25 s.
