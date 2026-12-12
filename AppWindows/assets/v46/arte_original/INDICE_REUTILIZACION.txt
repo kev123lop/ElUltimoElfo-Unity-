@@ -1,0 +1,3 @@
+region_06_sendero.png => region_00_sendero.png
+region_07_sendero.png => region_03_plaza.png
+region_09_sendero.png => region_08_sendero.png
