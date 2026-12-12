@@ -1,0 +1,29 @@
+{
+  "families": {
+    "fuego": {
+      "atlas": "ataques/fuego_atlas.png",
+      "frames": 12
+    },
+    "fuego_azul": {
+      "atlas": "ataques/fuego_azul_atlas.png",
+      "frames": 12
+    },
+    "espiritu": {
+      "atlas": "ataques/espiritu_atlas.png",
+      "frames": 12
+    },
+    "tormenta": {
+      "atlas": "ataques/tormenta_atlas.png",
+      "frames": 12
+    }
+  },
+  "cinematicas": [
+    "00_despertar_bosque.jpg",
+    "01_biblioteca_arcana.jpg",
+    "02_castillo_real.jpg",
+    "03_region_infernal.jpg",
+    "04_jardin_espiritual.jpg",
+    "05_santuario_eterno.jpg"
+  ],
+  "origen": "Efectos procesados desde laminas aportadas por usuario; escenas del proyecto y una ilustracion nueva."
+}

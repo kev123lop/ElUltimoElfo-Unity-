@@ -1,0 +1,58 @@
+{
+  "fuego_proyectil": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 6,
+    "rows": 4,
+    "frames": 24
+  },
+  "fuego_impacto": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 5,
+    "rows": 4,
+    "frames": 20
+  },
+  "fuego_azul_proyectil": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 6,
+    "rows": 4,
+    "frames": 24
+  },
+  "fuego_azul_impacto": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 5,
+    "rows": 4,
+    "frames": 20
+  },
+  "espiritu_proyectil": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 6,
+    "rows": 4,
+    "frames": 24
+  },
+  "espiritu_impacto": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 5,
+    "rows": 4,
+    "frames": 20
+  },
+  "tormenta_proyectil": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 6,
+    "rows": 4,
+    "frames": 24
+  },
+  "tormenta_impacto": {
+    "tile_width": 196,
+    "tile_height": 116,
+    "cols": 5,
+    "rows": 4,
+    "frames": 20
+  }
+}
